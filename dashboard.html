@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>STUDIO SESSION | Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Playfair+Display:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="noise-overlay"></div>
+    <div class="gradient-bg"></div>
+    
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <rect x="4" y="4" width="24" height="24" rx="6" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <path d="M10 12 L16 8 L22 12 L22 20 L16 24 L10 20 Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <circle cx="16" cy="16" r="2" fill="currentColor"/>
+                    </svg>
+                    <span>STUDIO<span>SESSION</span></span>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active" data-page="dashboard"><i class="fas fa-chart-line"></i><span>TRACE</span></a>
+                <a href="#" class="nav-item" data-page="subjects"><i class="fas fa-layer-group"></i><span>DOMAINS</span></a>
+                <a href="#" class="nav-item" data-page="planner"><i class="fas fa-calendar-star"></i><span>BLUEPRINT</span></a>
+                <a href="#" class="nav-item" data-page="study"><i class="fas fa-timer"></i><span>SESSION LOG</span></a>
+                <a href="#" class="nav-item" data-page="goals"><i class="fas fa-bullseye"></i><span>TARGETS</span></a>
+                <a href="#" class="nav-item" data-page="topics"><i class="fas fa-brain"></i><span>MEMORY VAULT</span></a>
+                <a href="#" class="nav-item" data-page="doubts"><i class="fas fa-question-octagon"></i><span>ANOMALIES</span></a>
+                <a href="#" class="nav-item" data-page="analytics"><i class="fas fa-chart-scatter"></i><span>INSIGHTS</span></a>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="user-badge">
+                    <div class="user-avatar"><i class="fas fa-user-astronaut"></i></div>
+                    <div class="user-info">
+                        <span class="user-name" id="userNameDisplay">Operator</span>
+                        <span class="user-status">ACTIVE</span>
+                    </div>
+                </div>
+                <button class="logout-btn" onclick="logout()"><i class="fas fa-sign-out-alt"></i><span>EXIT</span></button>
+            </div>
+        </aside>
+        
+        <main class="main-content">
+            <div class="page-header">
+                <div>
+                    <span class="page-badge">LIVE WATCH</span>
+                    <h2 class="page-title">Real-time study timer</h2>
+                </div>
+                <div class="clock-badge" id="globalClock"><i class="fas fa-clock"></i> --:--:--</div>
+            </div>
+            <div class="content-wrapper" id="contentArea"></div>
+        </main>
+    </div>
+    
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/subjects.js"></script>
+    <script src="js/planner.js"></script>
+    <script src="js/study.js"></script>
+    <script src="js/goals.js"></script>
+    <script src="js/topics.js"></script>
+    <script src="js/doubts.js"></script>
+    <script src="js/analytics.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

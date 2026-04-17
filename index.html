@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>STUDIO SESSION | Intelligence Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Playfair+Display:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="noise-overlay"></div>
+    <div class="gradient-bg"></div>
+    
+    <nav class="landing-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                    <rect x="4" y="4" width="24" height="24" rx="6" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                    <path d="M10 12 L16 8 L22 12 L22 20 L16 24 L10 20 Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                    <circle cx="16" cy="16" r="2" fill="currentColor"/>
+                </svg>
+                <span>STUDIO<span>SESSION</span></span>
+            </div>
+            <div class="nav-links">
+                <a href="#features">CAPABILITIES</a>
+                <a href="#workflow">PROCESS</a>
+                <a href="#about">MANIFESTO</a>
+            </div>
+        </div>
+    </nav>
+    
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                v2.0 // QUANTUM RELEASE
+            </div>
+            <h1 class="hero-title">
+                STUDY<br>
+                <span class="title-gradient">INTELLIGENCE</span>
+            </h1>
+            <div class="hero-description">
+                <p>Adaptive learning system powered by predictive analytics.<br>Real-time performance tracking with intelligent time allocation.</p>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <div class="stat-number">99.7<span class="stat-symbol">%</span></div>
+                    <div class="stat-label">RETENTION RATE</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <div class="stat-number">40<span class="stat-symbol">%</span></div>
+                    <div class="stat-label">EFFICIENCY GAIN</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">OPERATIONAL</div>
+                </div>
+            </div>
+            <button class="cta-button" id="getStartedBtn">
+                <span class="button-text">INITIALIZE SESSION</span>
+                <span class="button-icon"><i class="fas fa-arrow-right"></i></span>
+            </button>
+            <div class="hero-credit">
+                <span class="credit-line"></span>
+                <span>No passwords. No friction. Pure intelligence.</span>
+                <span class="credit-line"></span>
+            </div>
+        </div>
+    </section>
+    
+    <section id="features" class="features">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-badge">CORE CAPABILITIES</div>
+                <h2>ARCHITECTURE<br><span>OVERVIEW</span></h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" style="--delay:0">
+                    <div class="feature-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>REAL-TIME TRACE</h3>
+                    <p>Live progress tracking with predictive completion estimates and adaptive recalibration.</p>
+                </div>
+                <div class="feature-card" style="--delay:1">
+                    <div class="feature-icon"><i class="fas fa-calendar-star"></i></div>
+                    <h3>ADAPTIVE BLUEPRINT</h3>
+                    <p>Weight-based timetable generation using difficulty coefficients (3/2/1 weighting system).</p>
+                </div>
+                <div class="feature-card" style="--delay:2">
+                    <div class="feature-icon"><i class="fas fa-brain"></i></div>
+                    <h3>MEMORY VAULT</h3>
+                    <p>Semantic topic tracking with revision scheduling and strength progression analytics.</p>
+                </div>
+                <div class="feature-card" style="--delay:3">
+                    <div class="feature-icon"><i class="fas fa-question-octagon"></i></div>
+                    <h3>ANOMALY TRACKER</h3>
+                    <p>Priority-based doubt management with resolution tracking and solution storage.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+                        <rect x="4" y="4" width="24" height="24" rx="6" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <path d="M10 12 L16 8 L22 12 L22 20 L16 24 L10 20 Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <circle cx="16" cy="16" r="2" fill="currentColor"/>
+                    </svg>
+                    <span>STUDIO<span>SESSION</span></span>
+                </div>
+                <p class="footer-tagline">Study intelligence platform for the modern learner</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 STUDIO SESSION — All intelligence reserved</p>
+            </div>
+        </div>
+    </footer>
+    
+    <div class="auth-modal" id="authModal">
+        <div class="auth-modal-overlay"></div>
+        <div class="auth-modal-container">
+            <button class="modal-close" onclick="hideAuthModal()"><i class="fas fa-times"></i></button>
+            <div class="auth-modal-header">
+                <div class="auth-logo">
+                    <svg width="40" height="40" viewBox="0 0 32 32" fill="none">
+                        <rect x="4" y="4" width="24" height="24" rx="6" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <path d="M10 12 L16 8 L22 12 L22 20 L16 24 L10 20 Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <circle cx="16" cy="16" r="2" fill="currentColor"/>
+                    </svg>
+                    <h2>STUDIO<span>SESSION</span></h2>
+                </div>
+                <p class="auth-tagline">authenticate to access your intelligence hub</p>
+            </div>
+            <div class="auth-tabs">
+                <button class="auth-tab active" data-auth-tab="login">LOGIN</button>
+                <button class="auth-tab" data-auth-tab="signup">REGISTER</button>
+            </div>
+            <div id="authFormContainer"></div>
+        </div>
+    </div>
+    
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
